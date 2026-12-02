@@ -1,0 +1,135 @@
+<!-- Formatação html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+
+    <!-- Título da página -->
+    <title>Catálogo de Produtos - Loja de Artigos Esportivos</title>
+
+
+    <!-- Adicionando o link para o arquivo CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<!-- Corpo da página -->
+
+
+<body>
+    <h1>Jureré Sports - Catálogo de Artigos Esportivos</h1>
+    <h2>Equipamentos para atletas</h2>
+    <p>Equipamentos de alta performance para atletas amadores e profissionais.</p>
+    </ul>
+    <hr>
+    <!-- Elabore uma seção de listas detalhadas para categorias e subcategorias de produtos, utilizando listas não numeradas, numeradas e de definição, com exemplos claros e coerentes com o tema.-->
+    <h3>Categorias</h3>
+    <ul>
+        <li>Chuteira de futsal</li>
+        <img src=https://grupooscar.vtexassets.com/arquivos/ids/11071999/999999992719597_1.jpg?v=639149973645370000 alt="Chuteira de futsal" width="150" height="150">
+        <li>Bola de futebol</li>
+        <img src="https://mimilon.com.br/_next/image?url=https%3A%2F%2Fae01.alicdn.com%2Fkf%2FS88bf07baa37944c5b857790436a6b86a5.jpg&w=1920&q=75" alt="Bola de futebol" width="130" height="130">
+        <li>Bola de Vôlei</li>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyHYJhLKKbjMMYHm9uh6dm0KQKAdVY0wmPgUZTNBtaRQ&s=1024" alt="Bola de vôlei" width="130" height="130">
+        <li>Tenis de Basquete</li>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzZaVUd35OCAtLk7FaKA4Lf-PHnf74I47ppHfFfo8yFQ&s=1024" alt="Tênis de basquete" width="130" height="130">
+    </ul>
+    <h3>Ofertas Especiais</h3>
+    <ul>
+        <li>Combo de chuteiras e bolas com desconto</li>
+        <li>Luvas de golfe com desconto</li>
+    </ul>
+    <hr>
+
+
+    <!-- Fieldset para escolher opções de produtos -->
+    <fieldset>
+        <h2>Escolha suas opções</h2>
+        <p>Selecione os produtos que deseja adicionar ao seu carrinho:</p>
+        <form>
+            <label for="produto">Produto:</label>
+            <select id="produto" name="produto" required>
+                <option value="">Selecione um produto</option>
+                <option value="chuteira">Chuteira de futsal</option>
+                <option value="bola">Bola de futebol</option>
+                <option value="luvas">Luvas de golfe</option>
+                <option value="tenis">Tênis de corrida</option>
+            </select>
+            <br><br>
+            <label for="quantidade">Quantidade:</label>
+            <input type="number" id="quantidade" name="quantidade" min="1" max="10" required>
+            <br><br>
+            <button type="submit">Adicionar ao carrinho</button>
+        </form>
+    </fieldset>
+
+
+    <!-- Adicionando uma lista de preços e de ofertas especiais -->
+    <h4>Preços</h4>
+    <li>Chuteira de futsal: R$ 199,99</li>
+    <li>Bola de futebol: R$ 169,99</li>
+    <li>Luvas de golfe: R$ 59,99</li>
+    <li>Tenis de corrida: R$ 229,99</li>
+    <h4>Ofertas Especiais</h4>
+    <ul>
+        <li>Combo de chuteiras e bolas com desconto: R$ 349,99</li>
+        <li>Luvas de golfe com desconto: R$ 49,99</li>
+    </ul>
+    <hr>
+    </main>
+
+
+<!-- Características Técnicas dos Produtos -->
+    <h3>Características Técnicas dos Produtos</h3>
+    <table border="1" cellspacing="0" cellpadding="5">
+        <tr> <!-- Cabeçalho da tabela -->
+            <th>Produto</th>
+            <th>Preço</th>
+            <th>Descrição</th>
+            <th>Disponibilidade</th>
+        </tr> <!-- Linhas da tabela com informações dos produtos -->
+        <tr>
+            <td>Chuteira de futsal</td>
+            <td>R$ 199,99</td>
+            <td>Chuteira leve e resistente, ideal para jogos em quadras.</td>
+            <td>Em estoque</td>
+        </tr>
+        <tr>
+            <td>Bola de futebol</td>
+            <td>R$ 169,99</td>
+            <td>Bola oficial de tamanho 5, perfeita para treinos e jogos.</td>
+            <td>Em estoque</td>
+        </tr>
+        <tr>
+            <td>Luvas de golfe</td>
+            <td>R$ 59,99</td>
+            <td>Luvas confortáveis com grip aprimorado para melhor desempenho.</td>
+            <td>Em estoque</td>
+        </tr>
+        <tr>
+            <td>Tenis de corrida</td>
+            <td>R$ 229,99</td>
+            <td>Tênis com amortecimento avançado para corridas longas.</td>
+            <td>Esgotado</td>
+        </tr>
+    </table><!-- Fim da tabela de características técnicas dos produtos -->
+<hr>
+    <p>Para mais informações sobre nossos produtos, entre em contato conosco através do e-mail:
+        <a href="mailto:contato@jureresports.com">contato@jureresports.com</a>
+    </p>
+    <!-- Adicionando o rodapé da página -->
+    <footer>
+        <p>© 2026 Jureré Sports. Todos os direitos reservados.</p>
+    </footer>
+
+
+</body>
+
+
+</html>
+<!-- Fim do código HTML -->
