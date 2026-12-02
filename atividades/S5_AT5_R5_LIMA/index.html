@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Produtos - Arena Pro Sports</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- 
+        NOTA (FUTURO CSS):
+        Quando for estilizar esta página com CSS externo, descomente a linha abaixo 
+        e remova os atributos visuais antigos do HTML (como bgcolor, border, cellpadding, etc.).
+		<link rel="stylesheet" href="estilos.css"> 
+		-->
+ 
+</head>
+
+<!-- 
+    O atributo 'bgcolor' define uma cor de fundo suave para a página inteira em HTML puro.
+    A classe 'pagina-catalogo' servirá como seletor principal no futuro CSS.
+-->
+<body bgcolor="#F4F6F9" text="#1E293B" class="pagina-catalogo">
+
+    <!-- =====================================================================
+         CABEÇALHO DA PÁGINA
+         Uso de tags semânticas (<header>) e atributos de alinhamento para estruturação.
+    ====================================================================== 
+	-->
+    <header id="cabecalho-principal" align="center">
+        <h1>Arena Pro Sports — Catálogo Oficial 2026</h1>
+        <p><strong>Equipamentos de Alta Performance, Vestuário Técnico e Suplementação</strong></p>
+        <hr width="80%" size="2" color="#0F172A">
+    </header>
+
+    <!-- =====================================================================
+         SEÇÃO 1: HIERARQUIA E GLOSSÁRIO DE PRODUTOS (LISTAS)
+         Demonstra os três tipos de listas do HTML: <ul>, <ol> e <dl>.
+    ====================================================================== -->
+    <main id="conteudo-principal">
+        
+        <section id="secao-listas">
+            <h2>1. Departamentos e Organização do Catálogo</h2>
+            <p>Explore nossa linha de produtos organizada por modalidades, ranking de vendas e especificações técnicas.</p>
+
+            <!-- 1.1 LISTA NÃO NUMERADA (<ul>) COM ANINHAMENTO -->
+            <!-- Ideal para categorias onde a ordem não altera o significado -->
+            <h3>Categorias e Subcategorias (Lista Não Numerada)</h3>
+            <ul type="disc" class="lista-categorias">
+                <li><strong>Esportes Coletivos</strong>
+                    <!-- Sublista aninhada com marcador alterado via atributo 'type' -->
+                    <ul type="circle" class="sublista-categorias">
+                        <li>Futebol de Campo e Society (Chuteiras, Bolas Oficiais, Caneleiras)</li>
+                        <li>Basquete (Tênis de Amortecimento, Tabelas, Bolas de Couro Sintético)</li>
+                        <li>Voleibol (Joelheiras de Impacto, Redes Profissionais, Manguitos)</li>
+                    </ul>
+                </li>
+                <li><strong>Corrida e Atletismo (Running)</strong>
+                    <ul type="circle" class="sublista-categorias">
+                        <li>Calçados com Placa de Carbono</li>
+                        <li>Relógios GPS e Monitores Cardíacos</li>
+                        <li>Vestuário Ultraleve com Proteção UV</li>
+                    </ul>
+                </li>
+                <li><strong>Musculação e Cross Training</strong>
+                    <ul type="circle" class="sublista-categorias">
+                        <li>Pesos Livres (Halteres Sextavados, Kettlebells, Anilhas Olímpicas)</li>
+                        <li>Acessórios de Proteção (Cinturões LPO, Munhequeiras, Straps)</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- 1.2 LISTA NUMERADA (<ol>) -->
+            <!-- Ideal para rankings, etapas ou prioridades de compra -->
+            <h3>Top 5 Produtos Mais Procurados da Temporada (Lista Numerada)</h3>
+            <ol type="1" start="1" class="lista-ranking">
+                <li>Tênis CarbonFly Pro 3 — <em>Categoria: Corrida</em></li>
+                <li>Bola Oficial Match Pro FIFA Quality — <em>Categoria: Futebol</em></li>
+                <li>Kit Kettlebell Emborrachado (8kg, 12kg, 16kg) — <em>Categoria: Cross Training</em></li>
+                <li>Camisa Térmica Segunda Pele DryTech — <em>Categoria: Vestuário</em></li>
+                <li>Relógio Multisport GPS Titan X — <em>Categoria: Eletrônicos</em></li>
+            </ol>
+
+            <!-- 1.3 LISTA DE DEFINIÇÃO (<dl>) -->
+            <!-- Composta por <dt> (termo) e <dd> (descrição/definição). Excelente para glossários técnicos -->
+            <h3>Glossário de Tecnologias Esportivas (Lista de Definição)</h3>
+            <dl class="glossario-tecnico">
+                <dt><strong>Tecido Dry-Fit / Microfibra Aerada</strong></dt>
+                <dd>Malha sintética de poliéster projetada para transportar o suor da pele para a superfície externa do tecido, acelerando a evaporação e mantendo o corpo seco.</dd>
+
+                <dt><strong>Drop (Entressola de Tênis)</strong></dt>
+                <dd>Diferença de altura em milímetros entre o calcanhar e a ponta do pé no calçado. Drops maiores (8mm a 12mm) favorecem o amortecimento no calcanhar; drops menores (0mm a 4mm) estimulam a pisada natural.</dd>
+
+                <dt><strong>Costura Termoselada (Bolas)</strong></dt>
+                <dd>Processo de união dos gomos da bola por fusão térmica sem uso de linhas, garantindo 0% de absorção de água em gramados molhados e esfericidade perfeita.</dd>
+            </dl>
+        </section>
+
+        <br>
+        <hr width="90%" size="1" color="#CBD5E1">
+        <br>
+
+        <!-- =====================================================================
+             SEÇÃO 2: FICHA TÉCNICA DOS PRODUTOS (TABELA PRINCIPAL)
+             Uso de atributos HTML: border, cellpadding, cellspacing, bgcolor, 
+             background (imagem sutil), colspan, rowspan, align e valign.
+             Acessibilidade: <caption>, <thead>, <tbody>, <tfoot> e scope="col".
+        ====================================================================== -->
+        <section id="secao-tabela-produtos">
+            <h2>2. Especificações Técnicas e Disponibilidade</h2>
+            <p>Confira os detalhes técnicos, valores unitários e status de estoque dos itens em destaque.</p>
+
+            <!-- 
+                ATRIBUTOS DA TABELA:
+                - width="95%": Ocupa quase toda a largura da tela de forma responsiva.
+                - border="1": Define a espessura da borda externa e interna em HTML puro.
+                - cellpadding="10": Cria um respiro interno (padding) de 10px dentro de cada célula.
+                - cellspacing="0": Remove o espaço duplo entre as bordas das células.
+                - background="...": Aplica uma imagem de fundo com padrão geométrico muito sutil (via SVG embutido) 
+                  para textura visual sem prejudicar a leitura do texto.
+            -->
+            <table width="95%" align="center" border="1" bordercolor="#94A3B8" cellpadding="10" cellspacing="0" 
+                   bgcolor="#FFFFFF" 
+                   background="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'><circle cx='20' cy='20' r='1' fill='%23E2E8F0'/></svg>"
+                   class="tabela-produtos">
+                
+                <!-- <caption> é essencial para acessibilidade (leitores de tela anunciam o título da tabela) -->
+                <caption><strong>Tabela 01: Catálogo Técnico de Artigos Esportivos — Estoque Central</strong></caption>
+
+                <!-- CABEÇALHO DA TABELA (<thead>) -->
+                <thead>
+                    <tr bgcolor="#0F172A">
+                        <!-- scope="col" indica aos leitores de tela que esta célula é o cabeçalho da coluna -->
+                        <th scope="col" width="15%" align="center"><font color="#FFFFFF">Categoria</font></th>
+                        <th scope="col" width="22%" align="left"><font color="#FFFFFF">Produto</font></th>
+                        <th scope="col" width="35%" align="left"><font color="#FFFFFF">Especificações Técnicas</font></th>
+                        <th scope="col" width="14%" align="right"><font color="#FFFFFF">Preço Venda</font></th>
+                        <th scope="col" width="14%" align="center"><font color="#FFFFFF">Disponibilidade</font></th>
+                    </tr>
+                </thead>
+
+                <!-- CORPO DA TABELA (<tbody>) -->
+                <tbody>
+                    <!-- LINHA 1: Uso de 'rowspan="2"' para mesclar a categoria "Corrida" em duas linhas -->
+                    <tr>
+                        <td rowspan="2" align="center" valign="middle" bgcolor="#E2E8F0" class="celula-categoria">
+                            <strong>Corrida &<br>Atletismo</strong>
+                        </td>
+                        <td valign="top"><strong>Tênis CarbonFly Pro 3</strong><br><small>Cód: COR-001</small></td>
+                        <td valign="top">Placa propulsora em fibra de carbono; Drop: 8mm; Peso: 195g (tam. 40); Solado em borracha continental.</td>
+                        <td align="right" valign="middle"><strong>R$ 899,90</strong></td>
+                        <td align="center" valign="middle"><strong>Em Estoque (18 un.)</strong></td>
+                    </tr>
+
+                    <!-- LINHA 2: Tem apenas 4 tags <td> porque a primeira coluna foi mesclada acima -->
+                    <tr>
+                        <td valign="top"><strong>Relógio GPS Titan X</strong><br><small>Cód: COR-014</small></td>
+                        <td valign="top">GPS multibanda, oxímetro, monitor cardíaco óptico, bateria de 14 dias, resistência à água 10 ATM.</td>
+                        <td align="right" valign="middle"><strong>R$ 1.450,00</strong></td>
+                        <td align="center" valign="middle"><strong>Últimas Unidades (3 un.)</strong></td>
+                    </tr>
+
+                    <!-- LINHA 3: Categoria "Futebol" com rowspan="2" -->
+                    <tr>
+                        <td rowspan="2" align="center" valign="middle" bgcolor="#E2E8F0" class="celula-categoria">
+                            <strong>Futebol</strong>
+                        </td>
+                        <td valign="top"><strong>Bola Match Pro Oficial</strong><br><small>Cód: FUT-102</small></td>
+                        <td valign="top">Circunferência: 68-70cm; Peso: 410-450g; Câmara de butil; Construção termoselada sem costuras.</td>
+                        <td align="right" valign="middle"><strong>R$ 349,90</strong></td>
+                        <td align="center" valign="middle"><strong>Em Estoque (42 un.)</strong></td>
+                    </tr>
+
+                    <!-- LINHA 4 -->
+                    <tr>
+                        <td valign="top"><strong>Chuteira Campo Velocity</strong><br><small>Cód: FUT-109</small></td>
+                        <td valign="top">Cabedal sintético texturizado para controle de bola; Travas cônicas em TPU para gramado natural firme.</td>
+                        <td align="right" valign="middle"><strong>R$ 429,00</strong></td>
+                        <td align="center" valign="middle"><strong>Esgotado (Reposição em 5 dias)</strong></td>
+                    </tr>
+
+                    <!-- LINHA 5: Destaque promocional com cor de fundo diferenciada -->
+                    <tr bgcolor="#F8FAFC">
+                        <td align="center" valign="middle" bgcolor="#E2E8F0" class="celula-categoria">
+                            <strong>Cross Training</strong>
+                        </td>
+                        <td valign="top"><strong>Kettlebell Competição 16kg</strong><br><small>Cód: CRO-305</small></td>
+                        <td valign="top">Ferro fundido maciço com revestimento eletrostático; Alça anatômica de 33mm sem emendas.</td>
+                        <td align="right" valign="middle"><strong>R$ 289,90</strong></td>
+                        <td align="center" valign="middle"><strong>Em Estoque (12 un.)</strong></td>
+                    </tr>
+                </tbody>
+
+                <!-- RODAPÉ DA TABELA (<tfoot>) COM MESCLAGEM HORIZONTAL (colspan) -->
+                <tfoot>
+                    <tr bgcolor="#E2E8F0">
+                        <!-- colspan="5" une todas as 5 colunas em uma única célula informativa -->
+                        <td colspan="5" align="center">
+                            <small><em>* Valores sujeitos a alteração sem aviso prévio. Consulte condições especiais para clubes e assessorias esportivas.</em></small>
+                        </td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <br>
+        <hr width="90%" size="1" color="#CBD5E1">
+        <br>
+
+        <!-- =====================================================================
+             SEÇÃO 3: CADEIA DE SUPRIMENTOS (TABELA ENCADEADA / ANINHADA)
+             Contém uma tabela interna inserida dentro de uma célula (<td>) da 
+             tabela principal para relacionar Produto -> Fornecedores -> Custos.
+        ====================================================================== -->
+        <section id="secao-cadeia-suprimentos">
+            <h2>3. Gestão de Suprimentos e Fornecedores (Tabela Encadeada)</h2>
+            <p>Relação interna entre produtos do catálogo, seus respectivos distribuidores homologados e preços de custo por lote.</p>
+
+            <!-- TABELA EXTERNA (PAI) -->
+            <table width="95%" align="center" border="1" bordercolor="#64748B" cellpadding="12" cellspacing="0" bgcolor="#FFFFFF" class="tabela-suprimentos-pai">
+                <caption><strong>Tabela 02: Matriz de Compras e Fornecedores Homologados</strong></caption>
+                
+                <thead>
+                    <tr bgcolor="#1E3A8A">
+                        <th scope="col" width="25%" align="left"><font color="#FFFFFF">Produto do Catálogo</font></th>
+                        <th scope="col" width="15%" align="center"><font color="#FFFFFF">Preço de Venda</font></th>
+                        <th scope="col" width="60%" align="center"><font color="#FFFFFF">Detalhamento de Fornecedores e Custo de Compra (Tabela Interna)</font></th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- REGISTRO 1 DA TABELA PAI -->
+                    <tr>
+                        <td valign="top" bgcolor="#F8FAFC">
+                            <strong>Tênis CarbonFly Pro 3</strong><br>
+                            <small>SKU: COR-001</small><br><br>
+                            <span>Margem Alvo: 45%</span>
+                        </td>
+                        <td align="center" valign="middle">
+                            <strong>R$ 899,90</strong>
+                        </td>
+                        <!-- CÉLULA QUE HOSPEDA A TABELA ENCADEADA (FILHA) -->
+                        <td valign="top" bgcolor="#F1F5F9">
+                            
+                            <!-- INÍCIO DA TABELA ENCADEADA -->
+                            <table width="100%" border="1" bordercolor="#CBD5E1" cellpadding="6" cellspacing="0" bgcolor="#FFFFFF" class="tabela-fornecedores-filha">
+                                <thead>
+                                    <tr bgcolor="#475569">
+                                        <th scope="col" width="40%" align="left"><font color="#FFFFFF" size="2">Fornecedor</font></th>
+                                        <th scope="col" width="25%" align="center"><font color="#FFFFFF" size="2">Prazo Entrega</font></th>
+                                        <th scope="col" width="15%" align="center"><font color="#FFFFFF" size="2">Lote Mín.</font></th>
+                                        <th scope="col" width="20%" align="right"><font color="#FFFFFF" size="2">Custo Unit.</font></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><font size="2"><strong>RunTech Distribuidora Ltda</strong> (Principal)</font></td>
+                                        <td align="center"><font size="2">3 dias úteis</font></td>
+                                        <td align="center"><font size="2">20 pares</font></td>
+                                        <td align="right" bgcolor="#ECFDF5"><font size="2" color="#065F46"><strong>R$ 485,00</strong></font></td>
+                                    </tr>
+                                    <tr>
+                                        <td><font size="2">Global Sports Importação S.A.</font></td>
+                                        <td align="center"><font size="2">10 dias úteis</font></td>
+                                        <td align="center"><font size="2">50 pares</font></td>
+                                        <td align="right"><font size="2">R$ 460,00</font></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <!-- FIM DA TABELA ENCADEADA -->
+
+                        </td>
+                    </tr>
+
+                    <!-- REGISTRO 2 DA TABELA PAI -->
+                    <tr>
+                        <td valign="top" bgcolor="#F8FAFC">
+                            <strong>Bola Match Pro Oficial</strong><br>
+                            <small>SKU: FUT-102</small><br><br>
+                            <span>Margem Alvo: 50%</span>
+                        </td>
+                        <td align="center" valign="middle">
+                            <strong>R$ 349,90</strong>
+                        </td>
+                        <!-- CÉLULA QUE HOSPEDA A SEGUNDA TABELA ENCADEADA -->
+                        <td valign="top" bgcolor="#F1F5F9">
+                            
+                            <table width="100%" border="1" bordercolor="#CBD5E1" cellpadding="6" cellspacing="0" bgcolor="#FFFFFF" class="tabela-fornecedores-filha">
+                                <thead>
+                                    <tr bgcolor="#475569">
+                                        <th scope="col" width="40%" align="left"><font color="#FFFFFF" size="2">Fornecedor</font></th>
+                                        <th scope="col" width="25%" align="center"><font color="#FFFFFF" size="2">Prazo Entrega</font></th>
+                                        <th scope="col" width="15%" align="center"><font color="#FFFFFF" size="2">Lote Mín.</font></th>
+                                        <th scope="col" width="20%" align="right"><font color="#FFFFFF" size="2">Custo Unit.</font></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><font size="2"><strong>Fábrica SulAmericana de Bolas</strong></font></td>
+                                        <td align="center"><font size="2">5 dias úteis</font></td>
+                                        <td align="center"><font size="2">30 unid.</font></td>
+                                        <td align="right" bgcolor="#ECFDF5"><font size="2" color="#065F46"><strong>R$ 165,00</strong></font></td>
+                                    </tr>
+                                    <tr>
+                                        <td><font size="2">Atacadão do Esporte Brasil</font></td>
+                                        <td align="center"><font size="2">2 dias úteis</font></td>
+                                        <td align="center"><font size="2">10 unid.</font></td>
+                                        <td align="right"><font size="2">R$ 189,50</font></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+		<!-- =====================================================================
+     SEÇÃO 4: CADASTRO DE CLIENTES E CLUBE DE VANTAGENS (FORMULÁRIO)
+     Demonstra o uso de <form>, <fieldset>, <label>, <input>, <select>, 
+     <textarea> e <button> com acessibilidade e validação nativa.
+====================================================================== -->
+<section id="secao-cadastro-cliente">
+    <h2>4. Cadastro de Clientes — Clube Arena Pro</h2>
+    <p>Cadastre-se para receber alertas de reposição de estoque, descontos exclusivos e convites para eventos esportivos.</p>
+
+    <!-- 
+        ATRIBUTOS DO FORMULÁRIO:
+        - action="#": Define para onde os dados serão enviados (neste exercício didático, permanece na mesma página).
+        - method="POST": Método padrão e seguro para envio de dados cadastrais.
+    -->
+    <form action="#" method="POST" class="formulario-cadastro">
+
+        <!-- AGRUPAMENTO 1: DADOS PESSOAIS -->
+        <fieldset class="grupo-campos">
+            <legend>Dados Pessoais</legend>
+
+            <div class="campo-form">
+                <!-- O atributo 'for' do label deve ser idêntico ao 'id' do input para acessibilidade -->
+                <label for="nome-cliente">Nome Completo *</label>
+                <input type="text" id="nome-cliente" name="nome_cliente" 
+                       placeholder="Ex.: Mariana Silva Oliveira" required>
+            </div>
+
+            <!-- Linha com dois campos lado a lado no CSS -->
+            <div class="linha-dupla">
+                <div class="campo-form">
+                    <label for="email-cliente">E-mail Principal *</label>
+                    <input type="email" id="email-cliente" name="email_cliente" 
+                           placeholder="mariana@email.com" required>
+                </div>
+
+                <div class="campo-form">
+                    <label for="telefone-cliente">Telefone / WhatsApp *</label>
+                    <input type="tel" id="telefone-cliente" name="telefone_cliente" 
+                           placeholder="(11) 99999-9999" required>
+                </div>
+            </div>
+
+            <div class="linha-dupla">
+                <div class="campo-form">
+                    <label for="data-nascimento">Data de Nascimento</label>
+                    <input type="date" id="data-nascimento" name="data_nascimento">
+                </div>
+
+                <div class="campo-form">
+                    <label for="cpf-cliente">CPF (para emissão de Nota Fiscal)</label>
+                    <input type="text" id="cpf-cliente" name="cpf_cliente" 
+                           maxlength="14" placeholder="000.000.000-00">
+                </div>
+            </div>
+        </fieldset>
+
+        <!-- AGRUPAMENTO 2: PREFERÊNCIAS ESPORTIVAS -->
+        <fieldset class="grupo-campos">
+            <legend>Perfil Esportivo</legend>
+
+            <div class="campo-form">
+                <label for="esporte-favorito">Modalidade Principal *</label>
+                <select id="esporte-favorito" name="esporte_favorito" required>
+                    <option value="" disabled selected>Selecione uma categoria...</option>
+                    <option value="corrida">Corrida e Atletismo</option>
+                    <option value="futebol">Futebol (Campo / Society)</option>
+                    <option value="musculacao">Musculação e Cross Training</option>
+                    <option value="basquete">Basquete / Voleibol</option>
+                    <option value="natacao">Natação e Esportes Aquáticos</option>
+                </select>
+            </div>
+
+            <div class="campo-form">
+                <label>Nível de Prática:</label>
+                <div class="grupo-opcoes">
+                    <label class="opcao-inline">
+                        <input type="radio" name="nivel_pratica" value="iniciante" checked> Iniciante
+                    </label>
+                    <label class="opcao-inline">
+                        <input type="radio" name="nivel_pratica" value="intermediario"> Intermediário
+                    </label>
+                    <label class="opcao-inline">
+                        <input type="radio" name="nivel_pratica" value="profissional"> Atleta / Competidor
+                    </label>
+                </div>
+            </div>
+
+            <div class="campo-form">
+                <label for="observacoes">Observações ou Equipamentos de Interesse</label>
+                <textarea id="observacoes" name="observacoes" rows="3" 
+                          placeholder="Ex.: Tenho interesse em tênis com amortecimento para maratona (numeração 40)..."></textarea>
+            </div>
+
+            <div class="campo-form">
+                <label class="opcao-inline">
+                    <input type="checkbox" name="aceite_promocoes" value="sim" checked>
+                    Desejo receber ofertas e novidades por e-mail e WhatsApp.
+                </label>
+            </div>
+        </fieldset>
+
+        <!-- BOTÕES DE AÇÃO -->
+        <div class="acoes-formulario">
+            <button type="reset" class="btn-limpar">Limpar Campos</button>
+            <button type="submit" class="btn-enviar">Concluir Cadastro</button>
+        </div>
+
+    </form>
+</section>
+
+    </main>
+
+    <br><br>
+	
+	
+	
+
+    <!-- =====================================================================
+         RODAPÉ DA PÁGINA
+    ====================================================================== -->
+    <footer id="rodape-principal" align="center">
+        <hr width="80%" size="1" color="#94A3B8">
+        <p><small>Arena Pro Sports © 2026 — Documento técnico desenvolvido para fins didáticos de estruturação HTML5.</small></p>
+    </footer>
+
+</body>
+</html>
